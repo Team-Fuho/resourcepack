@@ -267,3 +267,13 @@
 11614 env/road/png/Vietnam_road_sign_W205b shell 0 0 1 0.1 env/road/stencils/stencil-8504
 11615 env/road/png/Vietnam_road_sign_W205c shell 0 0 1 0.1 env/road/stencils/stencil-8504
 11616 env/road/png/Vietnam_road_sign_W205d shell 0 0 1 0.1 env/road/stencils/stencil-8504
+11617 env/road/png/P127-40 shell 0 0 1
+11618 env/road/png/P127-60 shell 0 0 1
+11619 env/road/png/P127-70 shell 0 0 1
+11620 env/road/png/P127-90 shell 0 0 1
+11621 env/road/png/P127-80 shell 0 0 1
+11622 env/road/png/clearance-5m shell 0 0 1
+11623 env/road/png/clearance-marker shell 0 0 1
+11624 env/road/png/vehicle-type-car shell 0 0 1
+11625 env/road/png/vehicle-type-bus shell 0 0 1
+11626 env/road/png/vehicle-type-motorcycle shell 0 0 1
