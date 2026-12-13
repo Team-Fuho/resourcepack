@@ -98,7 +98,7 @@
 10306 env/brass/quoc_hoi_khoa_xvi shell 0 0 2
 
 # signs
-10400 env/signs/van_phong_chu_tich_nuoc default 0 0 1 env/street/backplate
+10400 env/signs/van_phong_chu_tich_nuoc default 0 0 1
 11610 env/road/png/d5m shell 0 0 1 0.1 env/road/stencils/stencil-e5ae
 11611 env/road/png/lim60 shell 0 0 1 0.1 env/road/stencils/stencil-e5ae
 11612 env/road/png/lim70 shell 0 0 1 0.1 env/road/stencils/stencil-e5ae
