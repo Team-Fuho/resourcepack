@@ -106,7 +106,15 @@ def save_stencil(mask: np.ndarray, path: Path):
 
 def main():
     STENCIL_DIR.mkdir(exist_ok=True)
-    png_files = sorted(PNG_DIR.glob("Vietnam_road_sign_*.png"))
+    sign_patterns = (
+        "Vietnam_road_sign_*.png",
+        "P127-*.png",
+        "clearance-*.png",
+        "vehicle-type-*.png",
+    )
+    png_files = [
+        path for pattern in sign_patterns for path in sorted(PNG_DIR.glob(pattern))
+    ]
 
     # Step 1: extract silhouettes + signature keys
     key_groups: dict[int, list[tuple[str, np.ndarray]]] = {}

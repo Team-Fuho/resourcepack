@@ -1,4 +1,9 @@
 {
+  "P127-40": "stencil-e5ae",
+  "P127-60": "stencil-e5ae",
+  "P127-70": "stencil-e5ae",
+  "P127-80": "stencil-e5ae",
+  "P127-90": "stencil-e5ae",
   "Vietnam_road_sign_I405a": "stencil-5e2f",
   "Vietnam_road_sign_I405b": "stencil-5e2f",
   "Vietnam_road_sign_I405c": "stencil-5106",
@@ -114,5 +119,10 @@
   "Vietnam_road_sign_W243c": "stencil-87f7",
   "Vietnam_road_sign_W245a": "stencil-8504",
   "Vietnam_road_sign_W245b": "stencil-b1cd",
-  "Vietnam_road_sign_W247": "stencil-8504"
+  "Vietnam_road_sign_W247": "stencil-8504",
+  "clearance-5m": "stencil-e5ae",
+  "clearance-marker": "stencil-e5ae",
+  "vehicle-type-bus": "stencil-970d",
+  "vehicle-type-car": "stencil-970d",
+  "vehicle-type-motorcycle": "stencil-970d"
 }
