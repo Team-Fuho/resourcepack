@@ -13,7 +13,7 @@ Use `## Category name` to start a section in the decal explorer. Its entries run
 
 IDs are global across the entire `decals.txt` file, including across explorer sections. Check every active row before assigning an ID and keep each entry in the section matching its asset category.
 
-The road entries `d5m`, `lim60`, `lim70`, `lim80`, and `lim90` already used IDs `11610`–`11614`. Later, road signs `Vietnam_road_sign_W203a` through `W205b` were assigned those same IDs, creating five collisions. The original entries keep `11610`–`11614`; the later signs use `11627`–`11631`. Keep the original entries under `## Traffic (11500-11699)` with the other road assets. Do not reassign either block without checking the full registry and updating the source entries together.
+IDs `11610`–`11614` were historically used by `d5m` and `lim60`–`lim90`, then reused for `Vietnam_road_sign_W203a` through `W205b`. The `d5m`/`lim` entries duplicated clearance and speed-limit decals already represented in the registry, so those five rows were removed. Keep `11610`–`11614` assigned to the W203a–W205b road signs. Before changing IDs, check every active registry row; section headings do not create separate ID namespaces.
 
 ## Before and after registry edits
 
