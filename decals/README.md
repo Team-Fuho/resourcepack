@@ -9,9 +9,11 @@
 
 ## Registry ID pitfall
 
-IDs are global across the entire `decals.txt` file. Section headings such as `# signs` and `# Traffic` are comments for organization; they do not create separate ID namespaces. Check every active row before assigning an ID, including rows in other sections, and keep each entry in the section matching its asset category.
+Use `## Category name` to start a section in the decal explorer. Its entries run up to the next category heading. Single-hash comments can annotate rows within a section. Rows before the first heading appear under Uncategorized.
 
-The road entries `d5m`, `lim60`, `lim70`, `lim80`, and `lim90` already used IDs `11610`–`11614`. Later, road signs `Vietnam_road_sign_W203a` through `W205b` were assigned those same IDs, creating five collisions. The original entries keep `11610`–`11614`; the later signs use `11627`–`11631`. Keep the original entries under `# Traffic (11500-11699)` with the other road assets. Do not reassign either block without checking the full registry and updating the source entries together.
+IDs are global across the entire `decals.txt` file, including across explorer sections. Check every active row before assigning an ID and keep each entry in the section matching its asset category.
+
+The road entries `d5m`, `lim60`, `lim70`, `lim80`, and `lim90` already used IDs `11610`–`11614`. Later, road signs `Vietnam_road_sign_W203a` through `W205b` were assigned those same IDs, creating five collisions. The original entries keep `11610`–`11614`; the later signs use `11627`–`11631`. Keep the original entries under `## Traffic (11500-11699)` with the other road assets. Do not reassign either block without checking the full registry and updating the source entries together.
 
 ## Before and after registry edits
 

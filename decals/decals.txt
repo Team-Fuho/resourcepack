@@ -9,7 +9,7 @@
 # caveats:
 # default mode wont exceed scale>2 (minecraft size = 4)
 
-# # National
+## National
 # normal
 10001 national/quochuy_new default 0 0 2
 10002 national/quochuy_new default 0 0 4
@@ -88,7 +88,7 @@
 # colision 10023
 10232 national/flag_fnl_vertical_v2 fast 0 -0.5 2
 
-# brass text
+## Brass text
 10300 env/brass/nha_quoc_hoi shell 0 0 6
 10301 env/brass/chu_tich shell 0 0 2
 10302 env/brass/hcm_side_left fast 0 0 2
@@ -97,7 +97,7 @@
 10305 env/brass/nha_quoc_hoi_serif shell 0 0 2
 10306 env/brass/quoc_hoi_khoa_xvi shell 0 0 2
 
-# signs
+## Signs
 10400 env/signs/van_phong_chu_tich_nuoc default 0 0 1
 11700 env/road/png/arrow_d1 fast 0 0 1
 11701 env/road/png/arrow_d2 fast 0 0 1
@@ -115,10 +115,10 @@
 11712 env/road/png/arrow_dithang fast 0 0 1
 11713 env/road/png/arrow_traiphai fast 0 0 1
 
-# badges
+## Badges
 10500 national/badges/quanhieu fast 0 0 1
 
-# Misc
+## Misc
 11000 graffiti/teamfuho_opaque fast 0 0 1
 11001 graffiti/teamfuho fast 0 0 1
 11002 graffiti/teamfuho shell 0 0 1
@@ -127,23 +127,23 @@
 11005 graffiti/teamfuho fast 0 0 2
 11006 graffiti/teamfuho shell 0 0 2
 
-# Diplomatic table flags
+## Diplomatic table flags
 11100 national/stands/cp shell 0 0 1
 11101 national/stands/vn shell 0 0 1
 11102 national/stands/lao shell 0 0 1
 
 
-# Pole
+## Pole
 11480 env/street/pole_strip pole 0 0 1
 11481 env/street/pole_alu pole 0 0 1
 
-# Street additions
+## Street additions
 11490 env/street/street_generic shell 0 0 1
 11491 env/street/street_hanoi shell 0 0 1 env/street/street_hanoi_back
 11482 env/street/generic shell 0 0 1 env/street/backplate
 11483 env/street/generic_w shell 0 0 1 env/street/backplate
 
-# Traffic (11500-11699)
+## Traffic (11500-11699)
 11500 env/road/png/Vietnam_road_sign_I407a shell 0 0 1 0.1 env/road/stencils/stencil-5106
 11501 env/road/png/Vietnam_road_sign_I408 shell 0 0 1 0.1 env/road/stencils/stencil-5106
 11502 env/road/png/Vietnam_road_sign_I423b shell 0 0 1 0.1 env/road/stencils/stencil-5106

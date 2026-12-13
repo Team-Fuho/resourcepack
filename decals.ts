@@ -4,11 +4,14 @@ import { copyFile } from "node:fs/promises";
 import * as path from "node:path";
 import sharp from "sharp";
 import {
-  decalModes as mode,
   globToRegex,
+  decalModes as mode,
   pbrMetals,
 } from "./scripts/decal-format.ts";
-import { buildExplorerHtml } from "./scripts/explore-template.ts";
+import {
+  buildExplorerHtml,
+  type ExplorerEntry,
+} from "./scripts/explore-template.ts";
 
 // Ensure required directories exist
 for (const dir of [
@@ -105,15 +108,6 @@ const lfs =
 // Texture mappings
 const textures: Record<string, string> = {};
 
-type ExplorerEntry = {
-  id: number;
-  name: string;
-  mode: string;
-  texPath: string;
-  x: number;
-  y: number;
-  s: number;
-};
 const explorable: ExplorerEntry[] = [];
 
 const DECALS_DIR = "decals";
@@ -510,10 +504,17 @@ const rescaleStretch = async (
 
 // Read and process decals
 const rawDecalText = await Bun.file("decals/decals.txt").text();
-const df = rawDecalText
-  .split("\n")
-  .map((line) => line.trim())
-  .filter((line) => line && !line.startsWith("#"));
+const categories = ["Uncategorized"];
+const df: { line: string; category: number }[] = [];
+for (const rawLine of rawDecalText.split("\n")) {
+  const line = rawLine.trim();
+  const heading = /^##\s+(.+)$/.exec(line);
+  if (heading) {
+    categories.push(heading[1]);
+  } else if (line && !line.startsWith("#")) {
+    df.push({ line, category: categories.length - 1 });
+  }
+}
 
 // Sign and hash helpers
 function sign(filePath: string): string {
@@ -571,6 +572,7 @@ const parseDecalLine = (line: string) => {
 
 // Add a decal entry
 function add(
+  category: number,
   iStr: string,
   name: string,
   modeKey: string,
@@ -594,9 +596,10 @@ function add(
   }
 
   explorable.push({
+    category,
     id: i,
     name,
-    mode: resolvedMode,
+    mode: modeKey,
     texPath: `assets/decals/textures/item/t${texKey}.png`,
     x,
     y,
@@ -682,7 +685,7 @@ function add(
 const paperItemPath = vd(path.join("assets/minecraft/items/paper.json"));
 const paperModelPath = vd(path.join("assets/minecraft/models/item/paper.json"));
 const entries = df
-  .map((line) => {
+  .map(({ line, category }) => {
     const {
       iStr,
       name,
@@ -694,6 +697,7 @@ const entries = df
       stencilRef,
     } = parseDecalLine(line);
     return add(
+      category,
       iStr as string,
       name as string,
       modeKey as string,
@@ -766,7 +770,7 @@ Bun.write(
 lfs()();
 
 // Generate explorer HTML
-Bun.write("explore.html", buildExplorerHtml(explorable));
+await Bun.write("explore.html", buildExplorerHtml(explorable, categories));
 
 // Copy texture files
 
