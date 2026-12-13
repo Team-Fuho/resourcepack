@@ -34,3 +34,9 @@ Recent history favors short, imperative subjects, often with prefixes: `feat:`, 
 - Keep commits focused and scoped to one change.
 - PRs should include: what changed, why, impacted assets/scripts, and local validation steps.
 - For visual/resource changes, include before/after screenshots (or equivalent preview evidence).
+
+## Decal system guideline:
+
+- DO NOT DUPLICATE ID
+- Before making any decal changes, read `decals/README.md`; follow its registry and generated asset rules.
+- `bun check` to double check before shipping

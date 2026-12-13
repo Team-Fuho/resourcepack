@@ -99,11 +99,6 @@
 
 # signs
 10400 env/signs/van_phong_chu_tich_nuoc default 0 0 1
-11610 env/road/png/d5m shell 0 0 1 0.1 env/road/stencils/stencil-e5ae
-11611 env/road/png/lim60 shell 0 0 1 0.1 env/road/stencils/stencil-e5ae
-11612 env/road/png/lim70 shell 0 0 1 0.1 env/road/stencils/stencil-e5ae
-11613 env/road/png/lim80 shell 0 0 1 0.1 env/road/stencils/stencil-e5ae
-11614 env/road/png/lim90 shell 0 0 1 0.1 env/road/stencils/stencil-e5ae
 11700 env/road/png/arrow_d1 fast 0 0 1
 11701 env/road/png/arrow_d2 fast 0 0 1
 11702 env/road/png/arrow_d3 fast 0 0 1
@@ -260,11 +255,16 @@
 11607 env/road/png/Vietnam_road_sign_I405c shell 0 0 1 0.1 env/road/stencils/stencil-5106
 11608 env/road/png/Vietnam_road_sign_I424b shell 0 0 1 0.1 env/road/stencils/stencil-5106
 11609 env/road/png/Vietnam_road_sign_I442 shell 0 0 1 0.1 env/road/stencils/stencil-c10b
-11610 env/road/png/Vietnam_road_sign_W203a shell 0 0 1 0.1 env/road/stencils/stencil-8504
-11611 env/road/png/Vietnam_road_sign_W203b shell 0 0 1 0.1 env/road/stencils/stencil-8504
-11612 env/road/png/Vietnam_road_sign_W203c shell 0 0 1 0.1 env/road/stencils/stencil-8504
-11613 env/road/png/Vietnam_road_sign_W205a shell 0 0 1 0.1 env/road/stencils/stencil-8504
-11614 env/road/png/Vietnam_road_sign_W205b shell 0 0 1 0.1 env/road/stencils/stencil-8504
+11610 env/road/png/d5m shell 0 0 1 0.1 env/road/stencils/stencil-e5ae
+11611 env/road/png/lim60 shell 0 0 1 0.1 env/road/stencils/stencil-e5ae
+11612 env/road/png/lim70 shell 0 0 1 0.1 env/road/stencils/stencil-e5ae
+11613 env/road/png/lim80 shell 0 0 1 0.1 env/road/stencils/stencil-e5ae
+11614 env/road/png/lim90 shell 0 0 1 0.1 env/road/stencils/stencil-e5ae
+11627 env/road/png/Vietnam_road_sign_W203a shell 0 0 1 0.1 env/road/stencils/stencil-8504
+11628 env/road/png/Vietnam_road_sign_W203b shell 0 0 1 0.1 env/road/stencils/stencil-8504
+11629 env/road/png/Vietnam_road_sign_W203c shell 0 0 1 0.1 env/road/stencils/stencil-8504
+11630 env/road/png/Vietnam_road_sign_W205a shell 0 0 1 0.1 env/road/stencils/stencil-8504
+11631 env/road/png/Vietnam_road_sign_W205b shell 0 0 1 0.1 env/road/stencils/stencil-8504
 11615 env/road/png/Vietnam_road_sign_W205c shell 0 0 1 0.1 env/road/stencils/stencil-8504
 11616 env/road/png/Vietnam_road_sign_W205d shell 0 0 1 0.1 env/road/stencils/stencil-8504
 11617 env/road/png/P127-40 shell 0 0 1

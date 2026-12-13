@@ -19,6 +19,7 @@ dependencies. Simply have Bun installed and run the `decals.bat`. **`F3` +
 ### 1. Decals
 
 - First, add pictures into `decals/`, guides and schema written in `decals.txt`.
+- Run `bun check` to validate decal IDs, parameters, referenced PNGs, and texture rules.
 - Run `bun run decals` to generate minecraft-compatible models apply to
   `minecraft:paper` item
 - Open `explore.html` in browser. Please don't use IE :)

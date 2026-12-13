@@ -3,6 +3,11 @@ import { existsSync, mkdirSync, statSync } from "node:fs";
 import { copyFile } from "node:fs/promises";
 import * as path from "node:path";
 import sharp from "sharp";
+import {
+  decalModes as mode,
+  globToRegex,
+  pbrMetals,
+} from "./scripts/decal-format.ts";
 import { buildExplorerHtml } from "./scripts/explore-template.ts";
 
 // Ensure required directories exist
@@ -133,12 +138,6 @@ type PbrRule = {
   flags: string;
 };
 
-const globToRegex = (pattern: string): RegExp => {
-  const escaped = pattern.replace(/[.+^${}()|[\]\\]/g, "\\$&");
-  const regex = `^${escaped.replace(/\*/g, "[^/]*")}$`;
-  return new RegExp(regex);
-};
-
 const parsePostprocess = (raw: string): PostprocessRule[] =>
   raw
     .split("\n")
@@ -263,18 +262,8 @@ const generateSpecMapBuffer = async (rule: PbrRule): Promise<Buffer> => {
   // G: metalness
   let g = 9; // default dielectric ~0.04
   const m = rule.metalnessStr.toLowerCase();
-  const metals: Record<string, number> = {
-    iron: 230,
-    gold: 231,
-    aluminum: 232,
-    chrome: 233,
-    copper: 234,
-    lead: 235,
-    platinum: 236,
-    silver: 237,
-  };
-  if (metals[m] !== undefined) {
-    g = metals[m];
+  if (pbrMetals[m] !== undefined) {
+    g = pbrMetals[m];
   } else {
     const mNum = Number.parseFloat(m);
     if (!Number.isNaN(mNum)) {
@@ -549,14 +538,6 @@ const makeHasher =
     textures[filePath] = result;
     return result;
   };
-
-const mode = {
-  fast: "f",
-  default: "d",
-  inbetween: "i",
-  shell: "s",
-  pole: "pole",
-} as const;
 
 const tex = makeHasher(true);
 const parseDecalLine = (line: string) => {

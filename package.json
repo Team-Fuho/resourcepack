@@ -7,6 +7,7 @@
     "lib": "lib"
   },
   "scripts": {
+    "check": "bun scripts/check-decals.ts",
     "build": "bun run clean && bun run decals && bun scripts/pack.ts patch && bun run mkmeta",
     "mkmeta": "bun scripts/mmeta.ts",
     "decals": "bun decals.ts",
